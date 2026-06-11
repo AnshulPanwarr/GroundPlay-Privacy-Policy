@@ -1,0 +1,163 @@
+**Privacy Policy**
+
+**GroundPlay**
+
+Effective Date: June 11, 2026 | Last Updated: June 11, 2026
+
+GroundPlay ("we," "our," or "us") operates the GroundPlay mobile application (the "App"). This Privacy Policy explains how we collect, use, store, and protect your personal information when you use our App. We are committed to safeguarding your privacy and being transparent about our data practices.
+
+We do NOT sell, rent, or share your personal data with third-party advertisers. Your data is used solely to provide and improve the GroundPlay experience.
+
+
+1. INFORMATION WE COLLECT
+
+1.1 Information You Provide
+
+- Account Information: Name, email address, and password — used for account creation and authentication.
+- Profile Information: Display name, bio, city, avatar selection, and sports preferences — used to build your public player profile.
+- Profile Photo: A single photo you choose from your device — used to display your profile picture to other users.
+- Team Information: Team name, sport, team code, and member list — used for team creation, management, and discovery.
+- Chat Messages: Text messages sent within team chat rooms — used to enable team communication.
+- Match & Rating Data: Match results, votes, and player ratings (skill, teamwork, sportsmanship) — used for leaderboard rankings and player profiles.
+
+1.2 Information Collected Automatically
+
+- Location Data: GPS coordinates (only when you grant permission) — used to find nearby teams and set team/venue locations.
+- Device Information: Device model, OS version, and app version — used for crash reporting and compatibility.
+- Usage Analytics: App interactions, screen views, and feature usage — used to improve the app experience and fix bugs.
+- Crash Logs: Stack traces and error logs when the app crashes — used to identify and fix technical issues.
+
+1.3 Information We Do NOT Collect
+
+- We do not access your contacts, call logs, or SMS.
+- We do not access your full photo gallery — only the single photo you explicitly select via the system picker.
+- We do not collect financial or payment information.
+- We do not record audio, video, or use your camera.
+- We do not track you across other apps or websites.
+
+
+2. HOW WE USE YOUR INFORMATION
+
+We use the information we collect to:
+
+- Create and manage your account.
+- Display your profile to other users in the community.
+- Enable team creation, discovery, and management.
+- Facilitate match challenges between teams.
+- Power the match voting and result system.
+- Build player ratings and leaderboard rankings.
+- Show nearby teams based on your location (when permitted).
+- Send push notifications for challenges, match updates, and team activity.
+- Improve app performance, fix bugs, and develop new features.
+
+
+3. HOW WE STORE & PROTECT YOUR DATA
+
+Your data is stored securely using Google Firebase infrastructure, which provides:
+
+- Encryption in transit — All data transmitted between your device and our servers is encrypted using TLS/SSL.
+- Encryption at rest — Data stored on Firebase servers is encrypted at rest.
+- Authentication security — Passwords are hashed and never stored in plain text.
+- Access controls — Firestore Security Rules and Storage Security Rules restrict data access to authorized users only.
+
+4. DATA SHARING & THIRD PARTIES
+
+4.1 Data Visible to Other Users
+
+The following information is visible to other GroundPlay users:
+
+- Display name, avatar/photo, bio, and city.
+- Teams you belong to and your role.
+- Match statistics, player ratings, and leaderboard position.
+- Messages in team chat rooms (visible to team members only).
+
+4.2 Third-Party Services
+
+We use the following third-party services to operate the App:
+
+- Firebase Authentication (Google LLC) — User sign-up, login, and account management.
+- Cloud Firestore (Google LLC) — Database for user profiles, teams, matches, and ratings.
+- Firebase Cloud Storage (Google LLC) — Storing profile photos.
+- Firebase Cloud Messaging (Google LLC) — Push notifications.
+- Firebase Crashlytics (Google LLC) — Crash reporting and diagnostics.
+- Firebase Analytics (Google LLC) — Anonymous usage analytics.
+- Google Maps / Location Services (Google LLC) — Location features for nearby teams.
+
+These services are governed by Google's Privacy Policy (https://policies.google.com/privacy).
+
+4.3 We Do NOT Share Data With
+
+- Advertisers or ad networks.
+- Data brokers.
+- Any other third parties for marketing purposes.
+
+
+5. APP PERMISSIONS
+
+- Internet (Required) — Core app functionality, syncing data with servers.
+- Location - Fine & Coarse (Optional) — Finding nearby teams, setting team/venue location on map. You can deny and use the app without it.
+- Notifications (Optional) — Receiving challenge alerts, match updates, and team messages. You can disable from device settings.
+- Network State (Required) — Checking connectivity for offline/online behavior.
+- Photo Access (Optional) — Selecting a profile photo via the system picker (no broad gallery access). Only when you choose to add a photo.
+
+
+6. LOCATION PRIVACY
+
+Location access is entirely optional. When granted:
+
+- Your GPS coordinates are used to find teams near you and to set your team's location.
+- Location is stored in your user profile to enable the "nearby teams" feature.
+- Location data is never shared with third parties beyond Firebase (our database provider).
+- You can revoke location permission at any time from your device's Settings app.
+- Revoking location permission does not affect other app functionality.
+
+
+7. PROFILE PHOTO PRIVACY
+
+We use Android's system photo picker, which means we can only see the single photo you select. We never access your gallery, camera roll, or any other files on your device.
+
+- Profile photos are stored securely in Firebase Cloud Storage.
+- Only you can upload or overwrite your own photo (enforced by security rules).
+- Your photo is visible to other users as part of your public profile.
+- You can remove your profile photo at any time from the Edit Profile screen.
+
+
+8. YOUR RIGHTS & CHOICES
+
+You have the following rights regarding your data:
+
+- Access & Edit — You can view and edit your profile information at any time from the Profile tab.
+- Delete Your Account — You can permanently delete your account and all associated data directly from the app (Profile > Settings & Legal > Delete Account).
+- Remove Profile Photo — You can remove your profile photo at any time from Edit Profile.
+- Revoke Permissions — You can revoke location or notification permissions from your device settings at any time.
+- Data Portability — You can request a copy of your data by contacting us.
+- Opt Out of Analytics — You can limit analytics data collection through your device's advertising settings.
+
+
+9. DATA RETENTION
+
+- Active accounts: Your data is retained as long as your account is active.
+- Deleted accounts: When you delete your account, we immediately delete your profile, match history, player stats, player ratings you authored, and profile photo from our servers.
+- Chat messages: Messages you sent in team chats may persist in those chat rooms even after account deletion.
+- Crash logs: Anonymized crash data may be retained for up to 90 days for diagnostic purposes.
+
+
+10. CHILDREN'S PRIVACY
+
+GroundPlay is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected data from a child under 13, we will take steps to delete that information promptly. If you are a parent or guardian and believe your child has provided us with personal information, please contact us.
+
+
+11. CHANGES TO THIS PRIVACY POLICY
+
+We may update this Privacy Policy from time to time. When we make changes, we will update the "Last Updated" date at the top of this page. For significant changes, we may notify you through the app or via email. We encourage you to review this Privacy Policy periodically. Your continued use of the App after changes are posted constitutes acceptance of the updated policy.
+
+
+12. CONTACT US
+
+If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
+
+Email: ap499466@gmail.com
+App: GroundPlay
+Developer: Anshul Panwar
+
+© 2026 GroundPlay. All rights reserved.
